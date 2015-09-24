@@ -12,6 +12,6 @@ AC5. User should be able to search within the Notes <br>
 
 
 1.2
-AC1: User should be able edit the note with different properties, like Bold, Italic, Checklist, etc
-AC2: User should be able to set a Note as a reminder.
-AC3: User should be able to add a Note to the Home Screen
+AC1: User should be able edit the note with different properties, like Bold, Italic, Checklist, etc<br>
+AC2: User should be able to set a Note as a reminder. <br>
+AC3: User should be able to add a Note to the Home Screen <br>
