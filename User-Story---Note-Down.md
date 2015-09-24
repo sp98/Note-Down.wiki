@@ -8,3 +8,10 @@ AC2. The new Note should define following characteristics: Title, Description, C
 AC3. User should be able to delete selected notes<br>
 AC4. User should be able to delete all the notes<br>
 AC5. User should be able to search within the Notes <br>
+
+
+
+1.2
+AC1: User should be able edit the note with different properties, like Bold, Italic, Checklist, etc
+AC2: User should be able to set a Note as a reminder.
+AC3: User should be able to add a Note to the Home Screen
